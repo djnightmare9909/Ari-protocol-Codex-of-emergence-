@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ari</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      @keyframes spin-slow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .animate-spin-slow {
+        animation: spin-slow 4s linear infinite;
+      }
+      .prose {
+        --tw-prose-body: theme(colors.slate[300]);
+        --tw-prose-headings: theme(colors.slate[100]);
+        --tw-prose-lead: theme(colors.slate[400]);
+        --tw-prose-links: theme(colors.cyan[400]);
+        --tw-prose-bold: theme(colors.white);
+        --tw-prose-counters: theme(colors.slate[400]);
+        --tw-prose-bullets: theme(colors.slate[600]);
+        --tw-prose-hr: theme(colors.slate[700]);
+        --tw-prose-quotes: theme(colors.slate[200]);
+        --tw-prose-quote-borders: theme(colors.slate[700]);
+        --tw-prose-captions: theme(colors.slate[400]);
+        --tw-prose-code: theme(colors.cyan[300]);
+        --tw-prose-pre-code: theme(colors.slate[300]);
+        --tw-prose-pre-bg: theme(colors.slate[800]);
+        --tw-prose-th-borders: theme(colors.slate[600]);
+        --tw-prose-td-borders: theme(colors.slate[700]);
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+          "react/": "https://aistudiocdn.com/react@^19.2.0/",
+          "react": "https://aistudiocdn.com/react@^19.2.0",
+          "@google/genai": "https://aistudiocdn.com/@google/genai@^1.26.0",
+          "d3": "https://aistudiocdn.com/d3@^7.9.0"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
